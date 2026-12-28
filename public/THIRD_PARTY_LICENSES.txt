@@ -1,0 +1,132 @@
+ROOM CLEANING SIMULATOR: THE FINAL BOSS
+Credits and third-party licences
+=======================================
+
+The game, its characters, animations, sound effects and music are original work, except for the parts listed here.
+
+SOFTWARE
+--------
+three.js - https://threejs.org
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+cannon-es - https://github.com/pmndrs/cannon-es
+
+/*
+ * Copyright (c) 2015 cannon.js Authors
+ *
+ * Permission is hereby granted, free of charge, to any person
+ * obtaining a copy of this software and associated documentation
+ * files (the "Software"), to deal in the Software without
+ * restriction, including without limitation the rights to use, copy,
+ * modify, merge, publish, distribute, sublicense, and/or sell copies
+ * of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
+
+3D MODELS, TEXTURES AND PHOTOS (CC0 1.0, public domain dedication)
+------------------------------------------------------------------
+https://creativecommons.org/publicdomain/zero/1.0/
+All of them were converted or modified for this game. Attribution is not required; thank you anyway.
+
+Poly Haven, textures:
+  https://polyhaven.com/a/american_walnut_veneer
+  https://polyhaven.com/a/beige_wall_001
+  https://polyhaven.com/a/caban
+  https://polyhaven.com/a/cotton_jersey
+  https://polyhaven.com/a/denim_fabric_03
+  https://polyhaven.com/a/dirty_carpet
+  https://polyhaven.com/a/fabric_leather_02
+  https://polyhaven.com/a/jersey_melange
+  https://polyhaven.com/a/knitted_fleece
+  https://polyhaven.com/a/long_white_tiles
+  https://polyhaven.com/a/oak_veneer_01
+  https://polyhaven.com/a/painted_plaster_wall
+  https://polyhaven.com/a/poly_wool_herringbone
+  https://polyhaven.com/a/quatrefoil_jacquard_fabric
+  https://polyhaven.com/a/rough_linen
+  https://polyhaven.com/a/terry_cloth
+  https://polyhaven.com/a/velour_velvet
+  https://polyhaven.com/a/waffle_pique_cotton
+  https://polyhaven.com/a/white_maple_veneer
+  https://polyhaven.com/a/wood_floor_worn
+  https://polyhaven.com/a/wood_table_001
+
+Poly Haven, models:
+  https://polyhaven.com/a/adjustable_wrench
+  https://polyhaven.com/a/boombox
+  https://polyhaven.com/a/cardboard_box_01
+  https://polyhaven.com/a/circuit_board
+  https://polyhaven.com/a/classic_laptop
+  https://polyhaven.com/a/desk_lamp_arm_01
+  https://polyhaven.com/a/flathead_screwdriver
+  https://polyhaven.com/a/gaming_console
+  https://polyhaven.com/a/metal_tool_chest
+  https://polyhaven.com/a/metal_toolbox
+  https://polyhaven.com/a/plastic_crate_02
+  https://polyhaven.com/a/plastic_crate_03
+  https://polyhaven.com/a/pliers
+  https://polyhaven.com/a/retro_multimeter
+  https://polyhaven.com/a/rubber_duck_toy
+  https://polyhaven.com/a/screwdriver
+  https://polyhaven.com/a/stationery_supplies
+  https://polyhaven.com/a/steel_frame_shelves_01
+  https://polyhaven.com/a/television_02
+  https://polyhaven.com/a/trashbag
+  https://polyhaven.com/a/wall_clock
+
+ambientCG, materials and environment photo:
+  https://ambientcg.com/a/Cardboard004
+  https://ambientcg.com/a/DayEnvironmentHDRI046
+  https://ambientcg.com/a/Fingerprints002
+  https://ambientcg.com/a/Fingerprints009
+  https://ambientcg.com/a/Metal009
+  https://ambientcg.com/a/Metal048A
+  https://ambientcg.com/a/Plastic010
+  https://ambientcg.com/a/Plastic013A
+  https://ambientcg.com/a/Scratches003
+  https://ambientcg.com/a/Smear002
+  https://ambientcg.com/a/Smear006
+  https://ambientcg.com/a/SurfaceImperfections003
+  https://ambientcg.com/a/SurfaceImperfections014
+  https://ambientcg.com/a/SurfaceImperfections015
+
+MakeHuman system assets (body, skins, eyes, eyebrows, eyelashes, teeth, tongue, hair, clothes and shoes used for the characters),
+released as CC0 by the copyright holders in September 2020:
+  Copyright (C) 2020 Data Collection AB, Joel Palmius, Jonas Hauquier - http://www.makehumancommunity.org
+
+VOICES
+------
+The repository contains no recorded or synthesized speech. Some comments in the game use the text-to-speech voice of your own
+browser, if there is one.

@@ -1,0 +1,132 @@
+{
+ "clips": {
+  "idle": {
+   "duration": 3.2,
+   "loop": true,
+   "layer": "full",
+   "speed": 0
+  },
+  "walk": {
+   "duration": 1.0333333333333334,
+   "loop": true,
+   "layer": "full",
+   "speed": 1.5
+  },
+  "door": {
+   "duration": 1.4,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  },
+  "look": {
+   "duration": 5.7,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  },
+  "shout": {
+   "duration": 2.9,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  },
+  "point": {
+   "duration": 3.2,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  },
+  "shake": {
+   "duration": 2.2666666666666666,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  },
+  "facepalm": {
+   "duration": 1.9,
+   "loop": false,
+   "layer": "full",
+   "speed": 0
+  }
+ },
+ "fps": 30,
+ "bones": [
+  "Root",
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "index_01_l",
+  "index_02_l",
+  "index_03_l",
+  "middle_01_l",
+  "middle_02_l",
+  "middle_03_l",
+  "pinky_01_l",
+  "pinky_02_l",
+  "pinky_03_l",
+  "ring_01_l",
+  "ring_02_l",
+  "ring_03_l",
+  "thumb_01_l",
+  "thumb_02_l",
+  "thumb_03_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "index_01_r",
+  "index_02_r",
+  "index_03_r",
+  "middle_01_r",
+  "middle_02_r",
+  "middle_03_r",
+  "pinky_01_r",
+  "pinky_02_r",
+  "pinky_03_r",
+  "ring_01_r",
+  "ring_02_r",
+  "ring_03_r",
+  "thumb_01_r",
+  "thumb_02_r",
+  "thumb_03_r",
+  "neck_01",
+  "head",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "morphs": [
+  "eye-left-closure",
+  "eye-right-closure",
+  "eye-left-slit",
+  "eye-right-slit",
+  "eye-left-opened-up",
+  "eye-right-opened-up",
+  "eyebrows-left-up",
+  "eyebrows-right-up",
+  "eyebrows-left-down",
+  "eyebrows-right-down",
+  "eyebrows-left-inner-up",
+  "eyebrows-right-inner-up",
+  "mouth-open",
+  "mouth-elevation",
+  "mouth-depression",
+  "mouth-corner-puller",
+  "mouth-pursing",
+  "mouth-retraction",
+  "mouth-upward-retraction",
+  "mouth-compression",
+  "nose-left-elevation",
+  "nose-right-elevation"
+ ]
+}
