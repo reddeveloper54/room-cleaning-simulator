@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Room Cleaning Simulator: The Final Boss</title>
+    <meta name="description" content="A gloriously over-the-top 3D cleaning game. Clean the world's messiest tech bedroom, defeat the dust boss and survive Dad. Free, in your browser." />
+    <meta name="theme-color" content="#0b0b14" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Room Cleaning Simulator: The Final Boss" />
+    <meta property="og:description" content="Clean the world's messiest tech bedroom, defeat the dust boss and survive Dad. Free, in your browser." />
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b0b14; color: #fff; font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; }
+      #loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding: 0 24px 9vh; box-sizing: border-box; overflow: hidden; background: #0b0b14; transition: opacity .6s; user-select: none; }
+      #loading .bg { position: absolute; inset: -4%; background: url(./cover.webp) center / cover; animation: ld-drift 24s ease-in-out infinite alternate; }
+      #loading .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,20,.62), rgba(11,11,20,.18) 38%, rgba(11,11,20,.94) 88%); }
+      @keyframes ld-drift { to { transform: scale(1.06) translateX(-1.5%); } }
+      .ld-logo { position: absolute; top: 13vh; left: 0; right: 0; text-align: center; font-family: Impact, 'Arial Black', sans-serif; font-size: clamp(38px, 7vw, 92px); line-height: .98; letter-spacing: 1px; text-shadow: 0 4px 0 #17395c, 0 10px 34px rgba(0,0,0,.75); }
+      .ld-logo span { display: block; margin-top: .12em; font-size: .52em; color: #ff4d5e; letter-spacing: 3px; text-shadow: 0 3px 0 #3a0008, 0 8px 24px rgba(0,0,0,.75); }
+      .ld-box { position: relative; width: min(620px, 100%); }
+      .ld-row { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 10px; }
+      #ld-text { font-size: 17px; font-weight: 600; }
+      #ld-pct { font-size: 34px; font-weight: 800; font-variant-numeric: tabular-nums; }
+      .ld-bar { height: 8px; border-radius: 4px; background: rgba(255,255,255,.16); overflow: hidden; }
+      #ld-fill { height: 100%; background: linear-gradient(90deg, #3aa0ff, #7dd3ff); transform: scaleX(0); transform-origin: left; transition: transform .25s ease-out; }
+      #ld-detail { min-height: 20px; margin-top: 9px; font-size: 13px; color: rgba(255,255,255,.66); font-variant-numeric: tabular-nums; }
+      .ld-btn { margin-top: 12px; padding: 12px 22px; border: 0; border-radius: 10px; background: #2f8be6; color: #fff; font: 700 15px inherit; font-family: inherit; cursor: pointer; }
+      .ld-btn:hover { background: #4a9ff2; } .ld-btn:focus-visible { outline: 3px solid #fff; }
+      #compat { position: fixed; inset: 0; z-index: 110; display: flex; align-items: center; justify-content: center; padding: 24px; background: rgba(11,11,20,.86); }
+      #compat[hidden], .ld-btn[hidden] { display: none; }
+      #compat > div { max-width: 540px; padding: 30px 32px; border-radius: 16px; background: #181a28; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+      #compat h1 { margin: 0 0 10px; font-size: 25px; } #compat p, #compat li { line-height: 1.5; color: #cfd3e2; } #compat ul { padding-left: 20px; }
+      @media (prefers-reduced-motion: reduce) { #loading .bg { animation: none; } }
+    </style>
+    <script src="./compat.js" defer></script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="ui"></div>
+    <div id="loading" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="bg"></div><div class="shade"></div>
+      <div class="ld-logo">ROOM CLEANING<br />SIMULATOR<span>THE FINAL BOSS</span></div>
+      <div class="ld-box">
+        <div class="ld-row"><div id="ld-text">Unpacking the mess…</div><div id="ld-pct">0%</div></div>
+        <div class="ld-bar"><div id="ld-fill"></div></div>
+        <div id="ld-detail"></div>
+        <button class="ld-btn" id="ld-retry" hidden>Reload</button>
+      </div>
+    </div>
+    <div id="compat" role="alertdialog" aria-labelledby="cp-title" hidden><div><h1 id="cp-title"></h1><p id="cp-text"></p><ul id="cp-list"></ul><button class="ld-btn" id="cp-go" hidden>Continue anyway</button></div></div>
+    <noscript><p style="position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#0b0b14">Please turn on JavaScript to play Room Cleaning Simulator.</p></noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

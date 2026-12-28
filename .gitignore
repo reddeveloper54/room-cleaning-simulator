@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+
+# Build output (npm run build)
+PUBLIC_RELEASE/
+dist/
+*.tsbuildinfo
+
+# Private: never commit
+assets_src/private/
+assets_src/voice/
+face.png
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+# Not cleared for publishing yet (see ASSETS.md)
+public/audio/tata_fa_curat.wav
+public/audio/tata_ce_i_asta.wav
+public/audio/player_aa.wav
+public/audio/player_ce.wav
+public/audio/player_unde.wav
+
+# Downloaded source assets (node tools/fetch_assets.mjs) and raw voice takes
+assets_src/*
+!assets_src/manifest.json
+
+# Blender scripts: not published until a licence is chosen
+blender/scripts/
+
+# Blender working files, renders and caches (they contain local paths)
+*.blend
+*.blend[0-9]*
+blender/renders/
+blender/textures/
+blender/bake/
+__pycache__/
+*.pyc
+
+# Test images, backups, notes
+qa/
+backup*/
+PROGRESS.md
+
+# Logs, editors, operating systems
+*.log
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
