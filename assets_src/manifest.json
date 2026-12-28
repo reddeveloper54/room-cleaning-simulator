@@ -1,0 +1,338 @@
+[
+ {
+  "id": "Cardboard004_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Cardboard004"
+ },
+ {
+  "id": "DayEnvironmentHDRI046_4K",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/DayEnvironmentHDRI046"
+ },
+ {
+  "id": "Fingerprints002_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Fingerprints002"
+ },
+ {
+  "id": "Fingerprints009_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Fingerprints009"
+ },
+ {
+  "id": "Metal009_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Metal009"
+ },
+ {
+  "id": "Metal048A_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Metal048A"
+ },
+ {
+  "id": "Plastic010_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Plastic010"
+ },
+ {
+  "id": "Plastic013A_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Plastic013A"
+ },
+ {
+  "id": "Scratches003_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Scratches003"
+ },
+ {
+  "id": "Smear002_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Smear002"
+ },
+ {
+  "id": "Smear006_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/Smear006"
+ },
+ {
+  "id": "SurfaceImperfections003_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/SurfaceImperfections003"
+ },
+ {
+  "id": "SurfaceImperfections014_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/SurfaceImperfections014"
+ },
+ {
+  "id": "SurfaceImperfections015_1K-JPG",
+  "type": "ambientcg",
+  "license": "CC0",
+  "source": "https://ambientcg.com/a/SurfaceImperfections015"
+ },
+ {
+  "id": "adjustable_wrench",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/adjustable_wrench"
+ },
+ {
+  "id": "boombox",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/boombox"
+ },
+ {
+  "id": "cardboard_box_01",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cardboard_box_01"
+ },
+ {
+  "id": "circuit_board",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/circuit_board"
+ },
+ {
+  "id": "classic_laptop",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/classic_laptop"
+ },
+ {
+  "id": "desk_lamp_arm_01",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/desk_lamp_arm_01"
+ },
+ {
+  "id": "flathead_screwdriver",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/flathead_screwdriver"
+ },
+ {
+  "id": "gaming_console",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/gaming_console"
+ },
+ {
+  "id": "metal_tool_chest",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_tool_chest"
+ },
+ {
+  "id": "metal_toolbox",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/metal_toolbox"
+ },
+ {
+  "id": "plastic_crate_02",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/plastic_crate_02"
+ },
+ {
+  "id": "plastic_crate_03",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/plastic_crate_03"
+ },
+ {
+  "id": "pliers",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/pliers"
+ },
+ {
+  "id": "retro_multimeter",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/retro_multimeter"
+ },
+ {
+  "id": "rubber_duck_toy",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/rubber_duck_toy"
+ },
+ {
+  "id": "screwdriver",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/screwdriver"
+ },
+ {
+  "id": "stationery_supplies",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/stationery_supplies"
+ },
+ {
+  "id": "steel_frame_shelves_01",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/steel_frame_shelves_01"
+ },
+ {
+  "id": "television_02",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/television_02"
+ },
+ {
+  "id": "trashbag",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/trashbag"
+ },
+ {
+  "id": "wall_clock",
+  "type": "model",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wall_clock"
+ },
+ {
+  "id": "american_walnut_veneer",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/american_walnut_veneer"
+ },
+ {
+  "id": "beige_wall_001",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/beige_wall_001"
+ },
+ {
+  "id": "caban",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/caban"
+ },
+ {
+  "id": "cotton_jersey",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/cotton_jersey"
+ },
+ {
+  "id": "denim_fabric_03",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/denim_fabric_03"
+ },
+ {
+  "id": "dirty_carpet",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/dirty_carpet"
+ },
+ {
+  "id": "fabric_leather_02",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/fabric_leather_02"
+ },
+ {
+  "id": "jersey_melange",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/jersey_melange"
+ },
+ {
+  "id": "knitted_fleece",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/knitted_fleece"
+ },
+ {
+  "id": "long_white_tiles",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/long_white_tiles"
+ },
+ {
+  "id": "oak_veneer_01",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/oak_veneer_01"
+ },
+ {
+  "id": "painted_plaster_wall",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/painted_plaster_wall"
+ },
+ {
+  "id": "poly_wool_herringbone",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/poly_wool_herringbone"
+ },
+ {
+  "id": "quatrefoil_jacquard_fabric",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/quatrefoil_jacquard_fabric"
+ },
+ {
+  "id": "rough_linen",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/rough_linen"
+ },
+ {
+  "id": "terry_cloth",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/terry_cloth"
+ },
+ {
+  "id": "velour_velvet",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/velour_velvet"
+ },
+ {
+  "id": "waffle_pique_cotton",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/waffle_pique_cotton"
+ },
+ {
+  "id": "white_maple_veneer",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/white_maple_veneer"
+ },
+ {
+  "id": "wood_floor_worn",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wood_floor_worn"
+ },
+ {
+  "id": "wood_table_001",
+  "type": "texture",
+  "license": "CC0",
+  "source": "https://polyhaven.com/a/wood_table_001"
+ }
+]
